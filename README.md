@@ -1,0 +1,1 @@
+A simple console-based calculator built in Java that performs addition, subtraction, multiplication, and division. Developed as part of the Java Development Internship at Codveda Technology. The project covers basic OOP concepts, user input handling, and edge case management like division by zero.
